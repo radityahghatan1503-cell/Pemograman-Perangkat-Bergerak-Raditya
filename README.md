@@ -1,17 +1,26 @@
-# poliwangi_academic_dashboard
+# Laporan Praktikum Modul 01: Mobile Ecosystem, Flutter Setup & Profile App
 
-A new Flutter project.
+- **Nama**: [Raditya Ghatan Syafirullah]
+- **NIM**: [362558302069]
+- **Kelas / ProdiTRPL: 2A / Sarjana Terapan TRPL
+- **Mata Kuliah**: Pemrograman Perangkat Bergerak (Semester 3)
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 1. Ringkasan Aktivitas
+Pada minggu ini saya belajar tentang apa itu android sdk, apa itu kegunaannya serta saya belajar tentang hot reload hot restart dan saya juga belajar tentang bagaimana nge run flutter pada modul ini bagaimana caranya biar bisa nyambung ke HP kita dengan menggunakan kabel data yang kita pakai.
 
-A few resources to get you started if this is your first Flutter project:
+## 2. Bukti Tangkapan Layar (Running App)
+[Sertakan minimal 2 screenshot bukti aplikasi profil berjalan di emulator atau HP fisik Anda]
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Screenshot Running 1](./screenshots/running_01.png)
+![Screenshot Running 2](./screenshots/running_02.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 3. Kendala yang Dihadapi & Solusinya
+- **Kendala**: [Contoh: Terjadi error cmdline-tools missing saat menjalankan flutter doctor]
+- **Solusi**: [Contoh: Membuka Android SDK Manager dan menginstal paket Command-line Tools (latest)]
+
+## 4. Jawaban Pertanyaan Refleksi
+1. **Pilihan Native vs Flutter**: Flutter   
+2. **Prinsip UI = f(state)**: Tampilan yang dapat dilihat dengan nyaman
+3. **Pentingnya Conventional Commits**: untuk menyimpan jawaban
